@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FULL PAGE CHAT BACKGROUND */
+.str-chat__channel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background: linear-gradient(to bottom,
+      hsl(var(--b1)),
+      hsl(var(--b2)));
+}
+
+/* CHAT CONTAINER */
+.str-chat__container {
+  max-width: 1200px;
+  width: 100%;
+  height: 90% !important;
+  margin: 0 auto !important;
+  border-radius: 12px;
+  overflow: hidden;
+
+  background-color: hsl(var(--b1));
+  color: hsl(var(--bc));
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* MESSAGE LIST */
+.str-chat__list {
+  background-color: hsl(var(--b1));
+  padding: 12px;
+}
+
+/* INPUT BOX */
+.str-chat__message-input {
+  background-color: hsl(var(--b2));
+  border-top: 1px solid hsl(var(--b3));
+}
+
+/* HEADER */
+.str-chat__header-livestream {
+  background-color: hsl(var(--b2));
+}
+
+/* ========================= */
+/* MESSAGE BUBBLES (FIXED) */
+/* ========================= */
+
+/* MY MESSAGE */
+.str-chat__message--me .str-chat__message-bubble {
+  background-color: hsl(var(--p));
+  color: hsl(var(--pc));
+}
+
+/* OTHER USER MESSAGE */
+.str-chat__message--other .str-chat__message-bubble {
+  background-color: hsl(var(--b3));
+  color: hsl(var(--bc));
+}
+
+/* REMOVE STREAM DEFAULT NOTIFICATIONS */
+.str-chat__list-notifications {
+  display: none;
+}
